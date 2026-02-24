@@ -1,0 +1,26 @@
+---
+# defaults file for infracloud.utils.maintenance
+
+# Paquets de base a installer sur tous les serveurs
+paquets_communs:
+  - curl
+  - wget
+  - vim
+  - htop
+  - tree
+
+# Paquets specifiques Ubuntu/Debian
+paquets_ubuntu:
+  - net-tools
+  - software-properties-common
+
+# Paquets specifiques Rocky/RedHat
+paquets_rocky:
+  - net-tools
+  - epel-release
+
+# Message du jour (MOTD)
+activer_motd: true
+entreprise_nom: "InfraCloud"
+environnement: "production"
+contact_admin: "admin@infracloud.local"
